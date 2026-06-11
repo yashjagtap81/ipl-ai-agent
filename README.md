@@ -1,4 +1,4 @@
-# 🏏 IPL AI Analytics Agent
+#  IPL AI Analytics Agent
 
 An AI-powered IPL cricket analytics dashboard that lets you ask anything about IPL in plain English!
 
@@ -6,16 +6,16 @@ An AI-powered IPL cricket analytics dashboard that lets you ask anything about I
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.x-red)
 ![Groq](https://img.shields.io/badge/Groq-LLaMA_3.3-orange)
 
-## 🤖 Features
+#🤖 Features
 - AI Chat — Ask any IPL question in plain English
 - Analytics Dashboard — Interactive charts
 - Top Players — Ranked tables for batsmen and bowlers
 - 150,000+ deliveries analyzed
 
-## 🛠️ Tech Stack
+##  Tech Stack
 Python | Streamlit | Groq API | LLaMA 3.3 70B | Pandas | Plotly
 
-## 🚀 How to Run
+##  How to Run
 
 ### 1. Install dependencies
 pip install streamlit groq pandas plotly python-dotenv
@@ -33,11 +33,11 @@ Place deliveries.csv in project folder
 ### 5. Run
 python -m streamlit run app.py
 
-## 💡 Sample Questions
+##  Sample Questions
 - Who is the best batsman in IPL?
 - Which team hits the most sixes?
 - Who took the most wickets?
 
-## 👨‍💻 Built by Yash Jagtap
+##  Built by Yash Jagtap
 - LinkedIn: linkedin.com/in/yash-jagtap-a2b97521a
 - GitHub: github.com/yashjagtap81
