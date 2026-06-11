@@ -6,7 +6,7 @@ An AI-powered IPL cricket analytics dashboard that lets you ask anything about I
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.x-red)
 ![Groq](https://img.shields.io/badge/Groq-LLaMA_3.3-orange)
 
-#🤖 Features
+# Features
 - AI Chat — Ask any IPL question in plain English
 - Analytics Dashboard — Interactive charts
 - Top Players — Ranked tables for batsmen and bowlers
