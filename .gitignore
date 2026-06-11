@@ -1,0 +1,5 @@
+.env
+deliveries.csv
+deliveries_clean.csv
+__pycache__/
+*.pyc
