@@ -13,7 +13,7 @@ An AI-powered IPL cricket analytics dashboard that lets you ask anything about I
 - 150,000+ deliveries analyzed
 
 ##  Tech Stack
-Python | Streamlit | Groq API | LLaMA 3.3 70B | Pandas | Plotly
+Python | Streamlit | Groq API | LLaMA 3.8 70B | Pandas | Plotly
 
 ##  How to Run
 
